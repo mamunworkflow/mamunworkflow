@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 62" width="920" height="62" role="img" aria-label="Archive colophon and contact">
+  <defs>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C6639" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#B88A52" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#E0A85C" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#B88A52" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8C6639" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="8" x2="900" y2="8" stroke="url(#ruleGrad)" stroke-width="1"/>
+  <polygon points="460,4 464,8 460,12 456,8" fill="#E0A85C" fill-opacity="0.8"/>
+  <text x="460" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" fill="#C9B293">Crafted with precision, curiosity &amp; quiet restraint.</text>
+  <text x="460" y="52" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="0.8" fill="#8C7456">mamun.workflow@gmail.com  &#x00B7;  github.com/mamunworkflow</text>
+</svg>

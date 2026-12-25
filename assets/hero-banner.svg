@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 272" width="920" height="272" role="img" aria-label="Md. Abdullah Al Mamun — mamunworkflow persona card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E160F"/>
+      <stop offset="52%" stop-color="#16100B"/>
+      <stop offset="100%" stop-color="#120D08"/>
+    </linearGradient>
+    <linearGradient id="crestBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A1F15"/>
+      <stop offset="55%" stop-color="#1A130D"/>
+      <stop offset="100%" stop-color="#120C08"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7A766" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#7E5E39" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C89655" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7D89E"/>
+      <stop offset="100%" stop-color="#D29A52"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#E5A956" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E5A956" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crestHalo" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#E8AE5B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8AE5B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer archive card -->
+  <rect x="4" y="4" width="912" height="264" rx="18" fill="url(#bg)" stroke="url(#goldStroke)" stroke-width="1.25"/>
+  <rect x="4" y="4" width="912" height="264" rx="18" fill="url(#amberHalo)"/>
+  <!-- Inner manuscript hairline -->
+  <rect x="13" y="13" width="894" height="246" rx="12" fill="none" stroke="#8C6A42" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Subtle corner filigree ticks -->
+  <path d="M22 30 V22 H30" fill="none" stroke="#D7A766" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 22 H898 V30" fill="none" stroke="#D7A766" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M22 242 V250 H30" fill="none" stroke="#D7A766" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 250 H898 V242" fill="none" stroke="#D7A766" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- Left crest portrait frame -->
+  <g>
+    <rect x="34" y="34" width="164" height="204" rx="14" fill="url(#crestBg)" stroke="#A77E4D" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="34" y="34" width="164" height="204" rx="14" fill="url(#crestHalo)"/>
+    <!-- Concentric geometric rings -->
+    <circle cx="116" cy="116" r="52" fill="none" stroke="#C89655" stroke-opacity="0.20" stroke-width="1"/>
+    <circle cx="116" cy="116" r="44" fill="none" stroke="#D7A766" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4"/>
+    <circle cx="116" cy="116" r="36" fill="#18110B" stroke="url(#goldStroke)" stroke-width="1.2"/>
+    <!-- Diamond cardinal markers -->
+    <polygon points="116,58 119,62 116,66 113,62" fill="#E0A85C" fill-opacity="0.8"/>
+    <polygon points="116,166 119,170 116,174 113,170" fill="#E0A85C" fill-opacity="0.8"/>
+    <!-- Monogram -->
+    <text x="116" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="1" fill="url(#goldText)">M</text>
+    <!-- Small horizontal rule + caption inside crest -->
+    <line x1="68" y1="184" x2="164" y2="184" stroke="#8C6A42" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="116" y="199" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.5" letter-spacing="1.8" fill="#B79E7C">ARCHIVE · 2026</text>
+    <!-- Signal badge matching reference -->
+    <rect x="46" y="208" width="58" height="19" rx="9.5" fill="#2A1E13" stroke="#C99655" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="57" cy="217.5" r="2.6" fill="#F2BE68"/>
+    <text x="64" y="220.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="600" letter-spacing="0.9" fill="#F3E5CE">SIGNAL</text>
+  </g>
+
+  <!-- Right persona header -->
+  <g>
+    <!-- Eyebrow pill -->
+    <rect x="226" y="34" width="110" height="22" rx="11" fill="#2D2014" stroke="#C6924E" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="281" y="48.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#E8B468">PERSONA CARD</text>
+
+    <!-- Display name -->
+    <text x="226" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#F5EBD8">Md. Abdullah Al Mamun</text>
+
+    <!-- Handle & role (single flow with tspan to prevent font-metric overlap) -->
+    <text x="226" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5"><tspan font-weight="600" fill="#E0A85C">@mamunworkflow</tspan><tspan fill="#9A8263">  ·  </tspan><tspan font-weight="500" fill="#C9B293">Full-Stack Engineer &amp; Automation Builder</tspan></text>
+
+    <!-- Tagline -->
+    <text x="226" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B29979">Building full-stack web apps, AI agent workflows &amp; open-source Bangla typography tools.</text>
+
+    <!-- Tech pills row -->
+    <g transform="translate(226, 160)">
+      <rect x="0" y="0" width="98" height="24" rx="12" fill="#211810" stroke="#7A5B36" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="14" cy="12" r="3.2" fill="#5A94CE"/>
+      <text x="24" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500" fill="#EADBC2">TypeScript</text>
+
+      <rect x="106" y="0" width="76" height="24" rx="12" fill="#211810" stroke="#7A5B36" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="120" cy="12" r="3.2" fill="#E0A85C"/>
+      <text x="130" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500" fill="#EADBC2">Next.js</text>
+
+      <rect x="190" y="0" width="76" height="24" rx="12" fill="#211810" stroke="#7A5B36" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="204" cy="12" r="3.2" fill="#DF9C44"/>
+      <text x="214" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500" fill="#EADBC2">Python</text>
+
+      <rect x="274" y="0" width="66" height="24" rx="12" fill="#211810" stroke="#7A5B36" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="288" cy="12" r="3.2" fill="#84B177"/>
+      <text x="298" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500" fill="#EADBC2">Shell</text>
+
+      <rect x="348" y="0" width="84" height="24" rx="12" fill="#211810" stroke="#7A5B36" stroke-opacity="0.55" stroke-width="0.9"/>
+      <circle cx="362" cy="12" r="3.2" fill="#9E82C7"/>
+      <text x="372" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="500" fill="#EADBC2">CSS &amp; UI</text>
+    </g>
+
+    <!-- Recessed stat tiles -->
+    <g transform="translate(226, 198)">
+      <rect x="0" y="0" width="122" height="40" rx="9" fill="#241B13" stroke="#6B4F30" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="14" y="15" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.2" letter-spacing="1.1" fill="#A38B6B">PUBLIC REPOS</text>
+      <text x="14" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#F5EBD8">4</text>
+
+      <rect x="132" y="0" width="136" height="40" rx="9" fill="#241B13" stroke="#6B4F30" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="146" y="15" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.2" letter-spacing="1.1" fill="#A38B6B">CONTRIBUTIONS</text>
+      <text x="146" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#F5EBD8">32</text>
+
+      <rect x="278" y="0" width="102" height="40" rx="9" fill="#241B13" stroke="#6B4F30" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="292" y="15" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.2" letter-spacing="1.1" fill="#A38B6B">STARS</text>
+      <text x="292" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#F5EBD8">2</text>
+    </g>
+
+    <!-- Decorative warm dot-matrix signal cluster (bottom right, echoing reference) -->
+    <g transform="translate(706, 178)" filter="url(#softGlow)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="13" y="0" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="26" y="0" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="39" y="0" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="52" y="0" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="65" y="0" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="78" y="0" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="91" y="0" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="104" y="0" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="117" y="0" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="130" y="0" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="143" y="0" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="156" y="0" width="9" height="9" rx="2" fill="#5A4024"/>
+      <!-- Row 2 -->
+      <rect x="0" y="13" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="13" y="13" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="26" y="13" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="39" y="13" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="52" y="13" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="65" y="13" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="78" y="13" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="91" y="13" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="104" y="13" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="117" y="13" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="130" y="13" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="143" y="13" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="156" y="13" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <!-- Row 3 -->
+      <rect x="0" y="26" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="13" y="26" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="26" y="26" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="39" y="26" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="52" y="26" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="65" y="26" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="78" y="26" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="91" y="26" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="104" y="26" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="117" y="26" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="130" y="26" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="143" y="26" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="156" y="26" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <!-- Row 4 -->
+      <rect x="0" y="39" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="13" y="39" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="26" y="39" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="39" y="39" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="52" y="39" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="65" y="39" width="9" height="9" rx="2" fill="#F2BE68"/>
+      <rect x="78" y="39" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="91" y="39" width="9" height="9" rx="2" fill="#3B2B1B"/>
+      <rect x="104" y="39" width="9" height="9" rx="2" fill="#C98A3E"/>
+      <rect x="117" y="39" width="9" height="9" rx="2" fill="#8C6231"/>
+      <rect x="130" y="39" width="9" height="9" rx="2" fill="#2A1F15"/>
+      <rect x="143" y="39" width="9" height="9" rx="2" fill="#5A4024"/>
+      <rect x="156" y="39" width="9" height="9" rx="2" fill="#2A1F15"/>
+    </g>
+    <text x="872" y="246" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.5" letter-spacing="0.6" fill="#7D674C">Renaissance Edition · @mamunworkflow</text>
+  </g>
+</svg>

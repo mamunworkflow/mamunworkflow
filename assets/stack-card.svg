@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 220" width="448" height="220" role="img" aria-label="Language Mix and Core Stack">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E160F"/>
+      <stop offset="100%" stop-color="#130E09"/>
+    </linearGradient>
+    <radialGradient id="ringGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0A85C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E0A85C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="3" y="3" width="442" height="214" rx="16" fill="url(#cardBg)" stroke="#9A7548" stroke-opacity="0.5" stroke-width="1.15"/>
+  <rect x="11" y="11" width="426" height="198" rx="11" fill="none" stroke="#6E5231" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="26" y="39" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#F5EBD8">Language Mix</text>
+  <text x="26" y="55" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.5" letter-spacing="1.4" fill="#B79E7C">CORE TECHNOLOGIES</text>
+
+  <rect x="306" y="24" width="116" height="22" rx="11" fill="#2A1E13" stroke="#C99655" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="364" y="38.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8" font-weight="600" letter-spacing="0.8" fill="#E8B468">OPEN &amp; WEB STACK</text>
+
+  <!-- Left circular stack emblem (stylized ring, no fake byte %) -->
+  <circle cx="96" cy="130" r="64" fill="url(#ringGlow)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#2B2017" stroke-width="12"/>
+  <!-- Balanced equal-weight decorative ring segments for 4 core technologies -->
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#DF9C44" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="0" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#5A94CE" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-72" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#84B177" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-144" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#9E82C7" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-216" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="34" fill="#18110B" stroke="#7A5B36" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="96" y="129" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#F5EBD8">4</text>
+  <text x="96" y="144" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="7.5" letter-spacing="1.1" fill="#B79E7C">PILLARS</text>
+
+  <!-- Right 4 framed technology pills matching reference -->
+  <g transform="translate(178, 72)">
+    <rect x="0" y="0" width="246" height="26" rx="13" fill="#211810" stroke="#A67D4B" stroke-opacity="0.58" stroke-width="0.95"/>
+    <circle cx="15" cy="13" r="4" fill="#DF9C44"/>
+    <text x="27" y="16.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#F3E6CE">Python</text>
+    <text x="232" y="16.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">Fonts &amp; AI</text>
+
+    <rect x="0" y="32" width="246" height="26" rx="13" fill="#211810" stroke="#6E5231" stroke-opacity="0.5" stroke-width="0.9"/>
+    <circle cx="15" cy="45" r="4" fill="#5A94CE"/>
+    <text x="27" y="48.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#F3E6CE">TypeScript</text>
+    <text x="232" y="48.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">Full-Stack Web</text>
+
+    <rect x="0" y="64" width="246" height="26" rx="13" fill="#211810" stroke="#6E5231" stroke-opacity="0.5" stroke-width="0.9"/>
+    <circle cx="15" cy="77" r="4" fill="#84B177"/>
+    <text x="27" y="80.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#F3E6CE">Shell</text>
+    <text x="232" y="80.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">Agent Tooling</text>
+
+    <rect x="0" y="96" width="246" height="26" rx="13" fill="#211810" stroke="#6E5231" stroke-opacity="0.5" stroke-width="0.9"/>
+    <circle cx="15" cy="109" r="4" fill="#9E82C7"/>
+    <text x="27" y="112.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#F3E6CE">CSS / HTML</text>
+    <text x="232" y="112.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">UI &amp; Typography</text>
+  </g>
+
+  <!-- Bottom segmented accent rail -->
+  <rect x="26" y="201" width="110" height="4" rx="2" fill="#DF9C44" opacity="0.88"/>
+  <rect x="140" y="201" width="110" height="4" rx="2" fill="#5A94CE" opacity="0.82"/>
+  <rect x="254" y="201" width="82" height="4" rx="2" fill="#84B177" opacity="0.82"/>
+  <rect x="340" y="201" width="82" height="4" rx="2" fill="#9E82C7" opacity="0.8"/>
+</svg>

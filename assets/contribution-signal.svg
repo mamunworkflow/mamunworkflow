@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 202" width="920" height="202" role="img" aria-label="Contribution signal — 32 contributions in the last year">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D150F"/>
+      <stop offset="100%" stop-color="#120D08"/>
+    </linearGradient>
+    <linearGradient id="insetBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16100B"/>
+      <stop offset="100%" stop-color="#1F1710"/>
+    </linearGradient>
+    <filter id="tileGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="912" height="194" rx="16" fill="url(#cardBg)" stroke="#9A7548" stroke-opacity="0.5" stroke-width="1.15"/>
+
+  <!-- Header -->
+  <text x="26" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#F5EBD8">Contribution signal</text>
+  <text x="894" y="33" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#C9B293">32 contributions in the last year</text>
+
+  <!-- Recessed rounded heatmap grid panel -->
+  <rect x="24" y="48" width="872" height="122" rx="12" fill="url(#insetBg)" stroke="#6B4F30" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- 20 x 5 stylized chunky archive tiles (abstract Renaissance rhythm motif) -->
+  <g transform="translate(38, 60)">
+    <!-- Row 0 -->
+    <rect x="0" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="42" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="84" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="126" y="0" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="168" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="210" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="252" y="0" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="294" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="336" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="378" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="420" y="0" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="462" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="504" y="0" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="546" y="0" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="588" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="630" y="0" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="672" y="0" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="714" y="0" width="36" height="16" rx="4" fill="#F2C06B" filter="url(#tileGlow)"/>
+    <rect x="756" y="0" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="798" y="0" width="36" height="16" rx="4" fill="#C98A3E"/>
+
+    <!-- Row 1 -->
+    <rect x="0" y="21" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="42" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="84" y="21" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="126" y="21" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="168" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="210" y="21" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="252" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="294" y="21" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="336" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="378" y="21" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="420" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="462" y="21" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="504" y="21" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="546" y="21" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="588" y="21" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="630" y="21" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="672" y="21" width="36" height="16" rx="4" fill="#C98A3E"/>
+    <rect x="714" y="21" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="756" y="21" width="36" height="16" rx="4" fill="#F2C06B" filter="url(#tileGlow)"/>
+    <rect x="798" y="21" width="36" height="16" rx="4" fill="#8C6231"/>
+
+    <!-- Row 2 -->
+    <rect x="0" y="42" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="42" y="42" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="84" y="42" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="126" y="42" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="168" y="42" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="210" y="42" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="252" y="42" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="294" y="42" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="336" y="42" width="36" height="16" rx="4" fill="#77A66B" filter="url(#tileGlow)"/>
+    <rect x="378" y="42" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="420" y="42" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="462" y="42" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="504" y="42" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="546" y="42" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="588" y="42" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="630" y="42" width="36" height="16" rx="4" fill="#F2C06B" filter="url(#tileGlow)"/>
+    <rect x="672" y="42" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="714" y="42" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="756" y="42" width="36" height="16" rx="4" fill="#C98A3E"/>
+    <rect x="798" y="42" width="36" height="16" rx="4" fill="#F5C976" filter="url(#tileGlow)"/>
+
+    <!-- Row 3 -->
+    <rect x="0" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="42" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="84" y="63" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="126" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="168" y="63" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="210" y="63" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="252" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="294" y="63" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="336" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="378" y="63" width="36" height="16" rx="4" fill="#C98A3E"/>
+    <rect x="420" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="462" y="63" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="504" y="63" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="546" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="588" y="63" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="630" y="63" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="672" y="63" width="36" height="16" rx="4" fill="#F2C06B" filter="url(#tileGlow)"/>
+    <rect x="714" y="63" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="756" y="63" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="798" y="63" width="36" height="16" rx="4" fill="#593F23"/>
+
+    <!-- Row 4 -->
+    <rect x="0" y="84" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="42" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="84" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="126" y="84" width="36" height="16" rx="4" fill="#46331F"/>
+    <rect x="168" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="210" y="84" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="252" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="294" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="336" y="84" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="378" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="420" y="84" width="36" height="16" rx="4" fill="#4D3822"/>
+    <rect x="462" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="504" y="84" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="546" y="84" width="36" height="16" rx="4" fill="#593F23"/>
+    <rect x="588" y="84" width="36" height="16" rx="4" fill="#2A2018"/>
+    <rect x="630" y="84" width="36" height="16" rx="4" fill="#C98A3E"/>
+    <rect x="672" y="84" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="714" y="84" width="36" height="16" rx="4" fill="#8C6231"/>
+    <rect x="756" y="84" width="36" height="16" rx="4" fill="#3B2B1C"/>
+    <rect x="798" y="84" width="36" height="16" rx="4" fill="#C98A3E"/>
+  </g>
+
+  <!-- Footer legend -->
+  <text x="26" y="186" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#836C50">Visual cadence motif &#x00B7; Exact daily graph lives below on GitHub</text>
+  <g transform="translate(796, 177)">
+    <text x="0" y="9" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">Less</text>
+    <rect x="30" y="1" width="9" height="9" rx="2" fill="#2A2018"/>
+    <rect x="42" y="1" width="9" height="9" rx="2" fill="#4D3822"/>
+    <rect x="54" y="1" width="9" height="9" rx="2" fill="#8C6231"/>
+    <rect x="66" y="1" width="9" height="9" rx="2" fill="#C98A3E"/>
+    <rect x="78" y="1" width="9" height="9" rx="2" fill="#F2C06B"/>
+    <text x="93" y="9" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#9E8667">More</text>
+  </g>
+</svg>

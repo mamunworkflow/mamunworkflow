@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 220" width="448" height="220" role="img" aria-label="GitHub Stats — profile signal">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E160F"/>
+      <stop offset="100%" stop-color="#130E09"/>
+    </linearGradient>
+    <linearGradient id="insetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#281E15"/>
+      <stop offset="100%" stop-color="#1A130D"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C88A3E"/>
+      <stop offset="100%" stop-color="#F2C06B"/>
+    </linearGradient>
+    <linearGradient id="barSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A6334"/>
+      <stop offset="100%" stop-color="#C89655"/>
+    </linearGradient>
+    <linearGradient id="vBar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7B5224"/>
+      <stop offset="100%" stop-color="#F2C06B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="3" y="3" width="442" height="214" rx="16" fill="url(#cardBg)" stroke="#9A7548" stroke-opacity="0.5" stroke-width="1.15"/>
+  <rect x="11" y="11" width="426" height="198" rx="11" fill="none" stroke="#6E5231" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="26" y="39" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#F5EBD8">GitHub Stats</text>
+  <text x="26" y="55" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.5" letter-spacing="1.4" fill="#B79E7C">PROFILE SIGNAL</text>
+
+  <rect x="326" y="24" width="96" height="22" rx="11" fill="#2A1E13" stroke="#C99655" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="374" y="38.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.2" font-weight="600" letter-spacing="0.9" fill="#E8B468">RENAISSANCE</text>
+
+  <!-- Left recessed Total Impact panel -->
+  <rect x="24" y="72" width="150" height="122" rx="12" fill="url(#insetBg)" stroke="#7A5B36" stroke-opacity="0.42" stroke-width="1"/>
+  <text x="38" y="96" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="8.5" letter-spacing="1.1" fill="#C9A26B">TOTAL IMPACT</text>
+  <text x="38" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F5EBD8">34</text>
+  <text x="38" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#9E8768">stars + contributions</text>
+
+  <!-- Decorative subtle bars inside impact card -->
+  <rect x="38" y="176" width="12" height="10" rx="2.5" fill="url(#vBar)" opacity="0.5"/>
+  <rect x="56" y="171" width="12" height="15" rx="2.5" fill="url(#vBar)" opacity="0.65"/>
+  <rect x="74" y="166" width="12" height="20" rx="2.5" fill="url(#vBar)" opacity="0.78"/>
+  <rect x="92" y="174" width="12" height="12" rx="2.5" fill="url(#vBar)" opacity="0.55"/>
+  <rect x="110" y="161" width="12" height="25" rx="2.5" fill="url(#vBar)" opacity="0.95"/>
+  <rect x="128" y="169" width="12" height="17" rx="2.5" fill="url(#vBar)" opacity="0.72"/>
+  <rect x="146" y="164" width="12" height="22" rx="2.5" fill="url(#vBar)" opacity="0.86"/>
+
+  <!-- Right 4 metric rows -->
+  <g transform="translate(190, 72)">
+    <!-- Row 1: Stars -->
+    <rect x="0" y="0" width="234" height="26" rx="8" fill="#211810" stroke="#6E5231" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="12" y="16.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="0.8" fill="#D5B991">&#x2605;  STARS</text>
+    <text x="222" y="16.5" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5EBD8">2</text>
+    <rect x="12" y="21.5" width="184" height="2" rx="1" fill="#35271A"/>
+    <rect x="12" y="21.5" width="64" height="2" rx="1" fill="url(#barSoft)"/>
+
+    <!-- Row 2: Contributions -->
+    <rect x="0" y="32" width="234" height="26" rx="8" fill="#211810" stroke="#8C6639" stroke-opacity="0.48" stroke-width="0.9"/>
+    <text x="12" y="48.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="0.8" fill="#E6C696">&#x25C8;  CONTRIBUTIONS</text>
+    <text x="222" y="48.5" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F7D89E">32</text>
+    <rect x="12" y="53.5" width="184" height="2" rx="1" fill="#35271A"/>
+    <rect x="12" y="53.5" width="154" height="2" rx="1" fill="url(#barAmber)"/>
+
+    <!-- Row 3: Public Repos -->
+    <rect x="0" y="64" width="234" height="26" rx="8" fill="#211810" stroke="#6E5231" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="12" y="80.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="0.8" fill="#D5B991">&#x25EB;  PUBLIC REPOS</text>
+    <text x="222" y="80.5" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5EBD8">4</text>
+    <rect x="12" y="85.5" width="184" height="2" rx="1" fill="#35271A"/>
+    <rect x="12" y="85.5" width="96" height="2" rx="1" fill="url(#barSoft)"/>
+
+    <!-- Row 4: Following -->
+    <rect x="0" y="96" width="234" height="26" rx="8" fill="#211810" stroke="#6E5231" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="12" y="112.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="0.8" fill="#D5B991">&#x25C9;  FOLLOWING</text>
+    <text x="222" y="112.5" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5EBD8">2</text>
+    <rect x="12" y="117.5" width="184" height="2" rx="1" fill="#35271A"/>
+    <rect x="12" y="117.5" width="52" height="2" rx="1" fill="url(#barSoft)"/>
+  </g>
+</svg>
