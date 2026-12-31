@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 220" width="448" height="220" role="img" aria-label="Language Mix and Core Stack in monochrome">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 220" width="448" height="220" role="img" aria-label="Language Mix and Core Stack">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#191919"/>
-      <stop offset="55%" stop-color="#0D0D0D"/>
-      <stop offset="100%" stop-color="#050505"/>
+      <stop offset="0%" stop-color="#1C1916"/>
+      <stop offset="56%" stop-color="#0E0D0C"/>
+      <stop offset="100%" stop-color="#070605"/>
     </linearGradient>
     <linearGradient id="glassOverlay" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#F7EFE4" stop-opacity="0.09"/>
+      <stop offset="44%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#D4AC86" stop-opacity="0.05"/>
     </linearGradient>
     <radialGradient id="ringGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#E5C7A6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E5C7A6" stop-opacity="0"/>
     </radialGradient>
     <style>
       .serif { font-family: Georgia, 'Times New Roman', serif; }
@@ -24,56 +24,56 @@
     </style>
   </defs>
 
-  <rect x="3" y="3" width="442" height="214" rx="16" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.15"/>
+  <rect x="3" y="3" width="442" height="214" rx="16" fill="url(#cardBg)" stroke="#D4AC86" stroke-opacity="0.30" stroke-width="1.15"/>
   <rect x="3" y="3" width="442" height="214" rx="16" fill="url(#glassOverlay)"/>
-  <rect x="11" y="11" width="426" height="198" rx="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  <rect x="11" y="11" width="426" height="198" rx="11" fill="none" stroke="#F5EFE6" stroke-opacity="0.09" stroke-width="1"/>
 
-  <text x="26" y="39" class="serif" font-size="19" font-weight="700" fill="#FFFFFF">Language Mix</text>
-  <text x="26" y="55" class="mono" font-size="8.5" letter-spacing="1.4" fill="#9E9E9E">CORE TECHNOLOGIES</text>
+  <text x="26" y="39" class="serif" font-size="19" font-weight="700" fill="#F5EFE6">Language Mix</text>
+  <text x="26" y="55" class="mono" font-size="8.5" letter-spacing="1.4" fill="#A69584">CORE TECHNOLOGIES</text>
 
-  <rect x="306" y="24" width="116" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="0.9"/>
-  <text x="364" y="38.5" text-anchor="middle" class="mono" font-size="8" font-weight="600" letter-spacing="0.8" fill="#F2F2F2">OPEN &amp; WEB STACK</text>
+  <rect x="306" y="24" width="116" height="22" rx="11" fill="#F5EFE6" fill-opacity="0.07" stroke="#E5C7A6" stroke-opacity="0.30" stroke-width="0.9"/>
+  <text x="364" y="38.5" text-anchor="middle" class="mono" font-size="8" font-weight="600" letter-spacing="0.8" fill="#F2E6D6">OPEN &amp; WEB STACK</text>
 
-  <!-- Left monochrome 4-pillar ring (Pure white -> Pearl -> Silver -> Charcoal gray) -->
+  <!-- 4-pillar ring blending Cap White -> Sandstone -> Clay -> Studio Graphite -->
   <circle cx="96" cy="130" r="66" fill="url(#ringGlow)"/>
-  <circle cx="96" cy="130" r="46" fill="none" stroke="#1E1E1E" stroke-width="12"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#1F1C19" stroke-width="12"/>
   <g class="ring-rot">
-    <circle cx="96" cy="130" r="57" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 6"/>
+    <circle cx="96" cy="130" r="57" fill="none" stroke="#E5C7A6" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 6"/>
   </g>
-  <circle cx="96" cy="130" r="46" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="0" transform="rotate(-90 96 130)"/>
-  <circle cx="96" cy="130" r="46" fill="none" stroke="#C8C8C8" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-72" transform="rotate(-90 96 130)"/>
-  <circle cx="96" cy="130" r="46" fill="none" stroke="#8A8A8A" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-144" transform="rotate(-90 96 130)"/>
-  <circle cx="96" cy="130" r="46" fill="none" stroke="#4D4D4D" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-216" transform="rotate(-90 96 130)"/>
-  <circle cx="96" cy="130" r="34" fill="#0C0C0C" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#F5EFE6" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="0" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#E5C7A6" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-72" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#BA8D67" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-144" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="46" fill="none" stroke="#6E675F" stroke-width="12" stroke-dasharray="68 221" stroke-dashoffset="-216" transform="rotate(-90 96 130)"/>
+  <circle cx="96" cy="130" r="34" fill="#0D0C0B" stroke="#E5C7A6" stroke-opacity="0.24" stroke-width="1"/>
   <text x="96" y="129" text-anchor="middle" class="serif" font-size="23" font-weight="700" fill="#FFFFFF">4</text>
-  <text x="96" y="144" text-anchor="middle" class="mono" font-size="7.5" letter-spacing="1.1" fill="#A3A3A3">PILLARS</text>
+  <text x="96" y="144" text-anchor="middle" class="mono" font-size="7.5" letter-spacing="1.1" fill="#B5A492">PILLARS</text>
 
-  <!-- Right 4 frosted glass-black framed pills -->
+  <!-- Right 4 framed tonal pills -->
   <g transform="translate(178, 72)">
-    <rect x="0" y="0" width="246" height="26" rx="13" fill="#1E1E1E" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.95"/>
-    <circle cx="15" cy="13" r="4" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="246" height="26" rx="13" fill="#1F1C19" stroke="#F5EFE6" stroke-opacity="0.30" stroke-width="0.95"/>
+    <circle cx="15" cy="13" r="4" fill="#F5EFE6"/>
     <text x="27" y="16.8" class="sans" font-size="11.5" font-weight="600" fill="#FFFFFF">Python</text>
-    <text x="232" y="16.5" text-anchor="end" class="mono" font-size="9" fill="#9E9E9E">Fonts &amp; AI</text>
+    <text x="232" y="16.5" text-anchor="end" class="mono" font-size="9" fill="#A6998C">Fonts &amp; AI</text>
 
-    <rect x="0" y="32" width="246" height="26" rx="13" fill="#1A1A1A" stroke="#D4D4D4" stroke-opacity="0.24" stroke-width="0.9"/>
-    <circle cx="15" cy="45" r="4" fill="#C8C8C8"/>
-    <text x="27" y="48.8" class="sans" font-size="11.5" font-weight="600" fill="#F2F2F2">TypeScript</text>
-    <text x="232" y="48.5" text-anchor="end" class="mono" font-size="9" fill="#8F8F8F">Full-Stack Web</text>
+    <rect x="0" y="32" width="246" height="26" rx="13" fill="#1C1814" stroke="#E5C7A6" stroke-opacity="0.28" stroke-width="0.9"/>
+    <circle cx="15" cy="45" r="4" fill="#E5C7A6"/>
+    <text x="27" y="48.8" class="sans" font-size="11.5" font-weight="600" fill="#F5EFE6">TypeScript</text>
+    <text x="232" y="48.5" text-anchor="end" class="mono" font-size="9" fill="#9E9183">Full-Stack Web</text>
 
-    <rect x="0" y="64" width="246" height="26" rx="13" fill="#161616" stroke="#A3A3A3" stroke-opacity="0.22" stroke-width="0.9"/>
-    <circle cx="15" cy="77" r="4" fill="#8A8A8A"/>
-    <text x="27" y="80.8" class="sans" font-size="11.5" font-weight="600" fill="#E5E5E5">Shell</text>
-    <text x="232" y="80.5" text-anchor="end" class="mono" font-size="9" fill="#8A8A8A">Agent Tooling</text>
+    <rect x="0" y="64" width="246" height="26" rx="13" fill="#191613" stroke="#BA8D67" stroke-opacity="0.26" stroke-width="0.9"/>
+    <circle cx="15" cy="77" r="4" fill="#BA8D67"/>
+    <text x="27" y="80.8" class="sans" font-size="11.5" font-weight="600" fill="#EDE3D5">Shell</text>
+    <text x="232" y="80.5" text-anchor="end" class="mono" font-size="9" fill="#96897B">Agent Tooling</text>
 
-    <rect x="0" y="96" width="246" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.9"/>
-    <circle cx="15" cy="109" r="4" fill="#4D4D4D" stroke="#B8B8B8" stroke-width="0.8"/>
-    <text x="27" y="112.8" class="sans" font-size="11.5" font-weight="600" fill="#D9D9D9">CSS / HTML</text>
-    <text x="232" y="112.5" text-anchor="end" class="mono" font-size="9" fill="#828282">UI &amp; Typography</text>
+    <rect x="0" y="96" width="246" height="26" rx="13" fill="#F5EFE6" fill-opacity="0.06" stroke="#8C847B" stroke-opacity="0.26" stroke-width="0.9"/>
+    <circle cx="15" cy="109" r="4" fill="#6E675F" stroke="#D4C7B9" stroke-width="0.8"/>
+    <text x="27" y="112.8" class="sans" font-size="11.5" font-weight="600" fill="#E5DDD2">CSS / HTML</text>
+    <text x="232" y="112.5" text-anchor="end" class="mono" font-size="9" fill="#8C8073">UI &amp; Typography</text>
   </g>
 
-  <!-- Bottom 4-shade monochrome accent rail -->
-  <rect x="26" y="201" width="110" height="4" rx="2" fill="#FFFFFF" opacity="0.92"/>
-  <rect x="140" y="201" width="110" height="4" rx="2" fill="#C4C4C4" opacity="0.88"/>
-  <rect x="254" y="201" width="82" height="4" rx="2" fill="#8A8A8A" opacity="0.82"/>
-  <rect x="340" y="201" width="82" height="4" rx="2" fill="#4D4D4D" opacity="0.85"/>
+  <!-- Bottom 4-shade earthen mono rail -->
+  <rect x="26" y="201" width="110" height="4" rx="2" fill="#F5EFE6" opacity="0.92"/>
+  <rect x="140" y="201" width="110" height="4" rx="2" fill="#E5C7A6" opacity="0.90"/>
+  <rect x="254" y="201" width="82" height="4" rx="2" fill="#BA8D67" opacity="0.86"/>
+  <rect x="340" y="201" width="82" height="4" rx="2" fill="#6E675F" opacity="0.88"/>
 </svg>

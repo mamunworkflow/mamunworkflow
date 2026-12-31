@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 92" width="448" height="92" role="img" aria-label="Focus Areas and Craft card">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1A1A1A"/>
-      <stop offset="100%" stop-color="#0A0A0A"/>
+      <stop offset="0%" stop-color="#1C1916"/>
+      <stop offset="100%" stop-color="#0B0A09"/>
     </linearGradient>
     <linearGradient id="glassOverlay" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="0%" stop-color="#F7EFE4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#D4AC86" stop-opacity="0.03"/>
     </linearGradient>
     <style>
       .serif { font-family: Georgia, 'Times New Roman', serif; }
@@ -14,11 +14,11 @@
       .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
     </style>
   </defs>
-  <rect x="3" y="3" width="442" height="86" rx="14" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.1"/>
+  <rect x="3" y="3" width="442" height="86" rx="14" fill="url(#cardBg)" stroke="#E5D8C7" stroke-opacity="0.24" stroke-width="1.1"/>
   <rect x="3" y="3" width="442" height="86" rx="14" fill="url(#glassOverlay)"/>
-  <circle cx="30" cy="34" r="3.5" fill="#B8B8B8"/>
-  <text x="42" y="38.5" class="serif" font-size="15.5" font-weight="700" fill="#F5F5F5">Focus Areas &amp; Craft</text>
-  <rect x="358" y="21" width="66" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#D4D4D4" stroke-opacity="0.30" stroke-width="0.9"/>
-  <text x="391" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#E5E5E5">SYSTEMS</text>
-  <text x="24" y="64" class="sans" font-size="12" fill="#A8A8A8">Full-stack Next.js storefronts, Python AI tooling &amp; typographic UI</text>
+  <circle cx="30" cy="34" r="3.5" fill="#B8AEA2"/>
+  <text x="42" y="38.5" class="serif" font-size="15.5" font-weight="700" fill="#F5EFE6">Focus Areas &amp; Craft</text>
+  <rect x="358" y="21" width="66" height="22" rx="11" fill="#F5EFE6" fill-opacity="0.07" stroke="#D4C2AE" stroke-opacity="0.32" stroke-width="0.9"/>
+  <text x="391" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#EDE3D5">SYSTEMS</text>
+  <text x="24" y="64" class="sans" font-size="12" fill="#ADA194">Full-stack Next.js storefronts, Python AI tooling &amp; typographic UI</text>
 </svg>

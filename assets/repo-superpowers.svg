@@ -1,26 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 168" width="448" height="168" role="img" aria-label="superpowers repository card">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#191919"/>
-      <stop offset="55%" stop-color="#0E0E0E"/>
-      <stop offset="100%" stop-color="#070707"/>
+      <stop offset="0%" stop-color="#1C1916"/>
+      <stop offset="56%" stop-color="#0F0E0D"/>
+      <stop offset="100%" stop-color="#080706"/>
     </linearGradient>
     <linearGradient id="glassOverlay" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#F7EFE4" stop-opacity="0.09"/>
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#D4AC86" stop-opacity="0.05"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.44"/>
-      <stop offset="50%" stop-color="#6E6E6E" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#D4D4D4" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#F5EFE6" stop-opacity="0.44"/>
+      <stop offset="52%" stop-color="#9A7D63" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#E5D8C7" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="glintGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CE9F76" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E5C7A6" stop-opacity="0"/>
     </linearGradient>
     <style>
       .serif { font-family: Georgia, 'Times New Roman', serif; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
-      @keyframes ruleRun { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 0.9; } 88% { opacity: 0.9; } 100% { transform: translateX(352px); opacity: 0; } }
-      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes ruleRun { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 0.95; } 88% { opacity: 0.95; } 100% { transform: translateX(344px); opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.48; } 50% { opacity: 1; } }
       .runner { animation: ruleRun 6.2s cubic-bezier(0.4, 0, 0.2, 1) 3.1s infinite; }
       .dot { animation: pulse 2.6s ease-in-out 1.3s infinite; }
       @media (prefers-reduced-motion: reduce) { .runner, .dot { animation: none !important; } }
@@ -29,22 +34,22 @@
 
   <rect x="3" y="3" width="442" height="162" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="1.15"/>
   <rect x="3" y="3" width="442" height="162" rx="14" fill="url(#glassOverlay)"/>
-  <rect x="9" y="9" width="430" height="150" rx="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
-  <line x1="22" y1="3.5" x2="96" y2="3.5" stroke="#D4D4D4" stroke-opacity="0.65" stroke-width="1.6"/>
-  <rect class="runner" x="20" y="3" width="56" height="1.5" fill="#FFFFFF"/>
+  <rect x="9" y="9" width="430" height="150" rx="10" fill="none" stroke="#F5EFE6" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="22" y1="3.5" x2="96" y2="3.5" stroke="#CE9F76" stroke-opacity="0.72" stroke-width="1.6"/>
+  <rect class="runner" x="20" y="3" width="64" height="1.5" fill="url(#glintGrad)"/>
 
-  <text x="24" y="38" class="serif" font-size="18.5" font-weight="700" fill="#FFFFFF">superpowers</text>
+  <text x="24" y="38" class="serif" font-size="18.5" font-weight="700" fill="#F5EFE6">superpowers</text>
 
-  <rect x="368" y="21" width="56" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.9"/>
-  <text x="396" y="35.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#F2F2F2">Public</text>
+  <rect x="368" y="21" width="56" height="22" rx="11" fill="#F5EFE6" fill-opacity="0.08" stroke="#E5C7A6" stroke-opacity="0.34" stroke-width="0.9"/>
+  <text x="396" y="35.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#F5EFE6">Public</text>
 
-  <text x="24" y="69" class="sans" font-size="12.5" fill="#B8B8B8">A complete software development methodology for AI</text>
-  <text x="24" y="88" class="sans" font-size="12.5" fill="#9E9E9E">coding agents built on composable skill workflows.</text>
-  <text x="24" y="107" class="mono" font-size="11" fill="#E6E6E6">Planning  &#x00B7;  TDD  &#x00B7;  Debugging  &#x00B7;  Verification</text>
+  <text x="24" y="69" class="sans" font-size="12.5" fill="#C4B9AC">A complete software development methodology for AI</text>
+  <text x="24" y="88" class="sans" font-size="12.5" fill="#A69B8E">coding agents built on composable skill workflows.</text>
+  <text x="24" y="107" class="mono" font-size="11" fill="#EDE3D5">Planning  &#x00B7;  TDD  &#x00B7;  Debugging  &#x00B7;  Verification</text>
 
-  <line x1="24" y1="126" x2="424" y2="126" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="24" y1="126" x2="424" y2="126" stroke="#E5D8C7" stroke-opacity="0.14" stroke-width="1"/>
 
-  <circle class="dot" cx="30" cy="145" r="4" fill="#B0B0B0"/>
-  <text x="41" y="149" class="sans" font-size="11.5"><tspan font-weight="500" fill="#E5E5E5">Shell</tspan><tspan class="mono" font-size="10" fill="#7D7D7D">  &#x00B7;  MIT  &#x00B7;  688 commits</tspan></text>
-  <text x="424" y="149" text-anchor="end" class="mono" font-size="11" fill="#D4D4D4">&#x2605; 1   &#x2387; 0</text>
+  <circle class="dot" cx="30" cy="145" r="4" fill="#CE9F76"/>
+  <text x="41" y="149" class="sans" font-size="11.5"><tspan font-weight="500" fill="#EDE3D5">Shell</tspan><tspan class="mono" font-size="10" fill="#8C8073">  &#x00B7;  MIT  &#x00B7;  688 commits</tspan></text>
+  <text x="424" y="149" text-anchor="end" class="mono" font-size="11" fill="#DFC2A2">&#x2605; 1   &#x2387; 0</text>
 </svg>

@@ -1,11 +1,12 @@
 <!--
-  Md. Abdullah Al Mamun (@mamunworkflow) — Monochrome Spectrum Edition Profile README
-  Full black & white tonal spectrum (deep black, charcoal, graphite, ash, silver, glass white, pearl, pure white).
+  Md. Abdullah Al Mamun (@mamunworkflow) — Earthen Monochrome Edition Profile README
+  Portrait-matched palette blending Obsidian Black, Studio Graphite, Glass/Pure White,
+  Warm Off-White / Ivory, Sandstone, and Muted Clay.
   Self-contained animated SVGs rendered directly from ./assets/ for reliable dark/light rendering.
 -->
 
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Md. Abdullah Al Mamun — @mamunworkflow monochrome persona card" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Md. Abdullah Al Mamun — @mamunworkflow earthen monochrome persona card" />
 </p>
 
 <p align="center">
